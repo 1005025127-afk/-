@@ -1,0 +1,3949 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 3400,
+      "height": 980,
+      "fill": "#F8F4EF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ylRcL",
+          "x": 193,
+          "y": 24,
+          "name": "AI竞品分析-首页",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 40,
+              "id": "kPVY2",
+              "x": 40,
+              "y": 96,
+              "name": "背景柔光",
+              "opacity": 0.82,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 150,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#EFE4FA",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FDEEE8",
+                    "position": 0.54
+                  },
+                  {
+                    "color": "#E9F6F4",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 334,
+              "height": 230
+            },
+            {
+              "type": "text",
+              "id": "uYEqI",
+              "x": 36,
+              "y": 72,
+              "name": "主标题",
+              "fill": "#3B2B43",
+              "textGrowth": "fixed-width",
+              "width": 324,
+              "content": "输入一个抖音或小红书账号，30 秒生成 AI 竞品分析报告",
+              "lineHeight": 1.18,
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "WXd1H",
+              "x": 36,
+              "y": 212,
+              "name": "副标题",
+              "fill": "#675A74",
+              "textGrowth": "fixed-width",
+              "width": 322,
+              "content": "不只看粉丝、互动和更新频率，还能直接看懂这个账号的内容策略、爆款规律和可借鉴方向",
+              "lineHeight": 1.6,
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 30,
+              "id": "Q9NAi",
+              "x": 24,
+              "y": 306,
+              "name": "操作卡片",
+              "fill": "#FFFDFB",
+              "width": 366,
+              "height": 214,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#EADFEF"
+              },
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#C7B5D930",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              }
+            },
+            {
+              "type": "text",
+              "id": "5pLQk",
+              "x": 46,
+              "y": 334,
+              "name": "输入标题",
+              "fill": "#3D2F45",
+              "textGrowth": "fixed-width",
+              "width": 140,
+              "content": "开始竞品分析",
+              "lineHeight": 1.3,
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 22,
+              "id": "dSTa0",
+              "x": 46,
+              "y": 368,
+              "name": "输入框",
+              "fill": "#F7F2FA",
+              "width": 322,
+              "height": 68,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E2D6EB"
+              }
+            },
+            {
+              "type": "text",
+              "id": "Bkw4v",
+              "x": 66,
+              "y": 392,
+              "name": "输入提示",
+              "fill": "#7D7189",
+              "textGrowth": "fixed-width",
+              "width": 280,
+              "content": "支持输入账号主页链接、账号 ID 或昵称",
+              "lineHeight": 1.4,
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 15,
+              "id": "VCFlN",
+              "x": 46,
+              "y": 448,
+              "name": "标签-抖音",
+              "fill": "#F4D6E3",
+              "width": 76,
+              "height": 30
+            },
+            {
+              "type": "text",
+              "id": "ViuTy",
+              "x": 72,
+              "y": 457,
+              "name": "标签-抖音文",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 28,
+              "content": "抖音",
+              "lineHeight": 1.2,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 15,
+              "id": "hOxmZ",
+              "x": 132,
+              "y": 448,
+              "name": "标签-小红书",
+              "fill": "#E8DFF9",
+              "width": 90,
+              "height": 30
+            },
+            {
+              "type": "text",
+              "id": "NI8aB",
+              "x": 157,
+              "y": 457,
+              "name": "标签-小红书文",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 46,
+              "content": "小红书",
+              "lineHeight": 1.2,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 26,
+              "id": "DOdoM",
+              "x": 46,
+              "y": 482,
+              "name": "主按钮",
+              "fill": "#4E395A",
+              "width": 322,
+              "height": 52
+            },
+            {
+              "type": "text",
+              "id": "gSmf2",
+              "x": 160,
+              "y": 498,
+              "name": "主按钮文",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 96,
+              "content": "开始分析",
+              "lineHeight": 1.2,
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "PrxYc",
+              "x": 24,
+              "y": 548,
+              "name": "中下部容器",
+              "width": 366,
+              "height": 300,
+              "fill": "#F8FBFF",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E6EEF8"
+              },
+              "layout": "vertical",
+              "gap": 14,
+              "padding": 14,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tfMc0",
+                  "name": "accountCard",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8EEF6"
+                  },
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J5wat",
+                      "name": "accountTitle",
+                      "fill": "#5B6B80",
+                      "content": "示例账号",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AxmxB",
+                      "name": "accountRow",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PpfEl",
+                          "name": "accountTag",
+                          "fill": "#7F8EA3",
+                          "content": "体验版",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "haunY",
+                          "name": "accountInfo",
+                          "fill": "#3D4A5D",
+                          "content": "demo_user / 123456",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YeNgp",
+                  "name": "valueCard",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8EEF6"
+                  },
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5EEey",
+                      "name": "valueTitle",
+                      "fill": "#5B6B80",
+                      "content": "产品价值",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hguTM",
+                      "name": "valueItem1",
+                      "fill": "#4A5A70",
+                      "content": "• 一键生成清晰分析结论",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OHDv6",
+                      "name": "valueItem2",
+                      "fill": "#4A5A70",
+                      "content": "• 结果结构化，便于复盘与分享",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IL0SX",
+                      "name": "valueItem3",
+                      "fill": "#4A5A70",
+                      "content": "• 保留关键上下文，减少重复输入",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e5Gly",
+                  "name": "historyEntry",
+                  "width": "fill_container",
+                  "fill": "#F4F8FD",
+                  "cornerRadius": 10,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E3EBF5"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "g3eaM",
+                      "name": "historyDot",
+                      "fill": "#9AA9BD",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "3K6FM",
+                      "name": "historyText",
+                      "fill": "#6C7C92",
+                      "content": "查看历史分析记录",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "i1nse",
+                      "name": "historyHint",
+                      "fill": "#9AA9BD",
+                      "content": "最近更新",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "ellipse",
+              "id": "gMyi4",
+              "x": 334,
+              "y": 70,
+              "name": "柔光点缀1",
+              "opacity": 0.72,
+              "fill": "#F3E8FB80",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "type": "ellipse",
+              "id": "IjLsV",
+              "x": 34,
+              "y": 264,
+              "name": "柔光点缀2",
+              "opacity": 0.7,
+              "fill": "#FCE8DE",
+              "width": 12,
+              "height": 12
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "AWjw5",
+          "x": 657,
+          "y": 24,
+          "name": "AI竞品分析-分析中",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "bWDKP",
+              "x": 24,
+              "y": 544,
+              "name": "下部步骤容器",
+              "width": 366,
+              "height": 328,
+              "fill": "#F8FBFF",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E6EEF8"
+              },
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "um0Rw",
+                  "name": "header",
+                  "fill": "#2A3A4B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "当前分析进度",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "E9OTM",
+                  "name": "stepsCard",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8EFF7"
+                  },
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rQPat",
+                      "name": "stepDone",
+                      "width": "fill_container",
+                      "fill": "#F1FBF5",
+                      "cornerRadius": 10,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SAN27",
+                          "name": "doneLeft",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "mMtgH",
+                              "name": "doneDot",
+                              "fill": "#33B679",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "YJVJb",
+                              "name": "doneText",
+                              "fill": "#2F4A3F",
+                              "content": "数据采集",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "tHPmG",
+                          "name": "doneTag",
+                          "fill": "#238A59",
+                          "content": "已完成",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Cv10p",
+                      "name": "stepNow",
+                      "width": "fill_container",
+                      "fill": "#EEF7FF",
+                      "cornerRadius": 10,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#CFE2F7"
+                      },
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JLLKz",
+                          "name": "nowLeft",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "lxBqd",
+                              "name": "nowDot",
+                              "fill": "#4C8DDE",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "8h81L",
+                              "name": "nowText",
+                              "fill": "#24446A",
+                              "content": "趋势判断",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xhKuJ",
+                          "name": "nowTag",
+                          "fill": "#2E6FBF",
+                          "content": "进行中",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zW3pE",
+                      "name": "stepTodo",
+                      "width": "fill_container",
+                      "fill": "#F7F9FC",
+                      "cornerRadius": 10,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "8f446",
+                          "name": "todoLeft",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "RDo8i",
+                              "name": "todoDot",
+                              "fill": "#B8C3D1",
+                              "width": 8,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "aQwX8",
+                              "name": "todoText",
+                              "fill": "#5C6B7D",
+                              "content": "结果整理",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "JbXM1",
+                          "name": "todoTag",
+                          "fill": "#8D9AAF",
+                          "content": "待完成",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RWqO7",
+                  "name": "waitCard",
+                  "width": "fill_container",
+                  "fill": "#F3F9FF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDEBFA"
+                  },
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cpR6d",
+                      "name": "waitTitle",
+                      "fill": "#2E5E8E",
+                      "content": "预计还需 20-30 秒",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RVnyW",
+                      "name": "waitDesc",
+                      "fill": "#4D6B88",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "正在为你做最后校准，请稍等一下，马上给出清晰结论。",
+                      "lineHeight": 1.45,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "aW0Mg",
+              "x": 36,
+              "y": 70,
+              "name": "标题",
+              "fill": "#3B2B43",
+              "textGrowth": "fixed-width",
+              "width": 260,
+              "content": "正在分析账号",
+              "lineHeight": 1.2,
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Dtock",
+              "x": 36,
+              "y": 120,
+              "name": "副标题",
+              "fill": "#6A5D77",
+              "textGrowth": "fixed-width",
+              "width": 320,
+              "content": "系统正在生成你的 AI 竞品分析报告",
+              "lineHeight": 1.58,
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 32,
+              "id": "6j6Mk",
+              "x": 24,
+              "y": 178,
+              "name": "视觉主卡",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 155,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#EFE6FB",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FEECE4",
+                    "position": 0.56
+                  },
+                  {
+                    "color": "#E5F4F1",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 366,
+              "height": 348,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#C7B5D930",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 24
+              }
+            },
+            {
+              "type": "ellipse",
+              "id": "tL989",
+              "x": 64,
+              "y": 218,
+              "name": "柔光圈1",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#FFFFFFB3",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FFFFFF00",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 120,
+              "height": 120
+            },
+            {
+              "type": "ellipse",
+              "id": "1yvKQ",
+              "x": 230,
+              "y": 280,
+              "name": "柔光圈2",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#F3DFF5",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F3DFF500",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 92,
+              "height": 92
+            },
+            {
+              "type": "ellipse",
+              "id": "ZFT7O",
+              "x": 138,
+              "y": 244,
+              "name": "进度环底",
+              "fill": "#FFFFFF66",
+              "width": 136,
+              "height": 136,
+              "stroke": {
+                "thickness": 10,
+                "fill": "#FFFFFF88"
+              }
+            },
+            {
+              "type": "ellipse",
+              "id": "1NrMH",
+              "x": 146,
+              "y": 252,
+              "name": "进度环主体",
+              "fill": "#00000000",
+              "width": 120,
+              "height": 120,
+              "stroke": {
+                "thickness": 8,
+                "fill": "#E18CBF"
+              }
+            },
+            {
+              "type": "text",
+              "id": "fcZ9e",
+              "x": 170,
+              "y": 292,
+              "name": "进度百分比",
+              "fill": "#4E395A",
+              "textGrowth": "fixed-width",
+              "width": 80,
+              "content": "72%",
+              "lineHeight": 1.1,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 34,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Bu5pD",
+              "x": 102,
+              "y": 392,
+              "name": "进度说明",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 208,
+              "content": "正在拆解内容结构与爆款规律",
+              "lineHeight": 1.35,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "eZDDm",
+              "x": 66,
+              "y": 434,
+              "name": "进度条底",
+              "fill": "#F2EBF9",
+              "width": 282,
+              "height": 12
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 6,
+              "id": "z8F3k",
+              "x": 66,
+              "y": 434,
+              "name": "进度条值",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E68FBE",
+                    "position": 0
+                  },
+                  {
+                    "color": "#C9A8EE",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 203,
+              "height": 12
+            },
+            {
+              "type": "text",
+              "id": "83TiN",
+              "x": 94,
+              "y": 458,
+              "name": "轻安抚文案",
+              "fill": "#776A84",
+              "textGrowth": "fixed-width",
+              "width": 232,
+              "content": "已完成大部分分析，请稍等片刻",
+              "lineHeight": 1.4,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "ellipse",
+              "id": "Ps1qa",
+              "x": 302,
+              "y": 186,
+              "name": "品牌柔光-右上",
+              "fill": "#E8DDF866",
+              "width": 64,
+              "height": 64
+            },
+            {
+              "type": "ellipse",
+              "id": "v50kp",
+              "x": 42,
+              "y": 470,
+              "name": "品牌柔光-左下",
+              "fill": "#DDEFEF66",
+              "width": 56,
+              "height": 56
+            },
+            {
+              "type": "ellipse",
+              "id": "DuWYC",
+              "x": 330,
+              "y": 210,
+              "name": "品牌点缀1",
+              "fill": "#FFFFFFA8",
+              "width": 8,
+              "height": 8
+            },
+            {
+              "type": "ellipse",
+              "id": "uSA4T",
+              "x": 344,
+              "y": 226,
+              "name": "品牌点缀2",
+              "fill": "#FFFFFF8C",
+              "width": 6,
+              "height": 6
+            },
+            {
+              "type": "ellipse",
+              "id": "VHSt4",
+              "x": 318,
+              "y": 238,
+              "name": "品牌点缀3",
+              "fill": "#FFFFFF73",
+              "width": 5,
+              "height": 5
+            },
+            {
+              "type": "frame",
+              "id": "vs6Li",
+              "x": 294,
+              "y": 547,
+              "name": "卡片引导插图区",
+              "width": 81,
+              "height": 39,
+              "fill": "#EEF5FF",
+              "cornerRadius": 12,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#DCE8F7"
+              },
+              "gap": 8,
+              "padding": [
+                8,
+                10
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "fXb32",
+                  "name": "guideBadge",
+                  "fill": "#DDEBFA",
+                  "width": 24,
+                  "height": 24
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 4,
+                  "id": "tvjPq",
+                  "name": "guideLine1",
+                  "fill": "#C9DAEE",
+                  "width": 32,
+                  "height": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MjXxo",
+          "x": 1107,
+          "y": 24,
+          "name": "AI竞品分析-报告结果",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Pq38z",
+              "x": 24,
+              "y": 760,
+              "name": "底部操作区容器",
+              "width": 366,
+              "height": 112,
+              "fill": "#F8FBFF",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E6EEF8"
+              },
+              "gap": 10,
+              "padding": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nJeFx",
+                  "name": "保存报告",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8F4"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g8htY",
+                      "name": "saveTxt",
+                      "fill": "#6A7D92",
+                      "content": "保存报告",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m6iAk",
+                  "name": "分享结果",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8F4"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WOo5z",
+                      "name": "shareTxt",
+                      "fill": "#6A7D92",
+                      "content": "分享结果",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QgRB7",
+                  "name": "继续分析",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#4F8EF7",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#4A86EA"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uHHKs",
+                      "name": "continueTxt",
+                      "fill": "#FFFFFF",
+                      "content": "继续分析",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 18,
+              "id": "GueDu",
+              "x": 24,
+              "y": 28,
+              "name": "账号基础卡",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 128,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EEE4F3"
+              }
+            },
+            {
+              "type": "ellipse",
+              "id": "kGMLT",
+              "x": 42,
+              "y": 59,
+              "name": "头像占位",
+              "fill": "#EBDFF6",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "type": "text",
+              "id": "NJFkX",
+              "x": 104,
+              "y": 52,
+              "name": "账号名",
+              "fill": "#3B2B43",
+              "content": "@慢慢做内容",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "NbEQf",
+              "x": 104,
+              "y": 91,
+              "name": "平台标签",
+              "fill": "#F7DDE8",
+              "width": 58,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "lesp7",
+              "x": 116,
+              "y": 95,
+              "name": "平台文案",
+              "fill": "#5A4B66",
+              "content": "小红书",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "0cC1j",
+              "x": 170,
+              "y": 91,
+              "name": "标签1",
+              "fill": "#E8EEF9",
+              "width": 52,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "XlSnK",
+              "x": 185,
+              "y": 95,
+              "name": "标签1文",
+              "fill": "#5A4B66",
+              "content": "美妆",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "WW768",
+              "x": 229,
+              "y": 91,
+              "name": "标签2",
+              "fill": "#E7F5F2",
+              "width": 70,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "iqynS",
+              "x": 242,
+              "y": 95,
+              "name": "标签2文",
+              "fill": "#5A4B66",
+              "content": "成长记录",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 20,
+              "id": "3omVS",
+              "x": 24,
+              "y": 168,
+              "name": "核心结论卡",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 145,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#F0E5FB",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FDEEE7",
+                    "position": 0.58
+                  },
+                  {
+                    "color": "#E8F5F3",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 366,
+              "height": 120,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E9DDF2"
+              }
+            },
+            {
+              "type": "text",
+              "id": "7Yy06",
+              "x": 42,
+              "y": 186,
+              "name": "核心结论标题",
+              "fill": "#4B3B57",
+              "content": "AI 核心结论",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "r7veq",
+              "x": 42,
+              "y": 212,
+              "name": "核心结论文",
+              "fill": "#5D506A",
+              "textGrowth": "fixed-width",
+              "width": 324,
+              "content": "这个账号的增长核心来自“高共鸣问题切入 + 低门槛可执行建议”，爆款内容集中在新人可立即照做的清单型选题。",
+              "lineHeight": 1.45,
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 18,
+              "id": "H55Pp",
+              "x": 24,
+              "y": 300,
+              "name": "全景画像卡",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 132,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EEE4F3"
+              }
+            },
+            {
+              "type": "text",
+              "id": "TKMzD",
+              "x": 40,
+              "y": 318,
+              "name": "全景标题",
+              "fill": "#3B2B43",
+              "content": "账号全景画像",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "uGD7A",
+              "x": 40,
+              "y": 346,
+              "name": "全景内容",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 332,
+              "content": "账号定位：新手友好型功效护肤\n内容方向：避坑对比、平替推荐、早晚护肤流程\n更新节奏：日更偏稳定，晚间发布表现更优\n互动表现：评论区提问活跃，收藏转化明显",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "pKfOE",
+              "x": 24,
+              "y": 444,
+              "name": "爆款规律卡",
+              "fill": "#FFFEFD",
+              "width": 176,
+              "height": 168,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E8DCEB"
+              }
+            },
+            {
+              "type": "text",
+              "id": "gfyCi",
+              "x": 38,
+              "y": 460,
+              "name": "爆款标题",
+              "fill": "#3B2B43",
+              "content": "爆款规律拆解",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "9ZawQ",
+              "x": 38,
+              "y": 486,
+              "name": "爆款内容",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 148,
+              "content": "• 选题高频围绕“踩雷”\n• 标题常用数字+对比\n• 前3秒先抛痛点\n• 收藏导向强于点赞",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "YjjiT",
+              "x": 214,
+              "y": 444,
+              "name": "策略解读卡",
+              "fill": "#FFFEFD",
+              "width": 176,
+              "height": 168,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E8DCEB"
+              }
+            },
+            {
+              "type": "text",
+              "id": "7sGv6",
+              "x": 228,
+              "y": 460,
+              "name": "策略标题",
+              "fill": "#3B2B43",
+              "content": "AI 策略解读",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "axTBQ",
+              "x": 228,
+              "y": 486,
+              "name": "策略内容",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 148,
+              "content": "• 持续建立“可信经验”\n• 用模板化结构降理解成本\n• 在评论区完成二次转化\n• 通过系列化强化复访",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "EWFBI",
+              "x": 24,
+              "y": 624,
+              "name": "行动建议卡",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 140,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#F4E7FA",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FDEFE7",
+                    "position": 0.6
+                  },
+                  {
+                    "color": "#EAF6F3",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 366,
+              "height": 124,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E7D9F1"
+              },
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#C7B5D930",
+                "offset": {
+                  "x": 0,
+                  "y": 6
+                },
+                "blur": 16
+              }
+            },
+            {
+              "type": "text",
+              "id": "k6RDa",
+              "x": 40,
+              "y": 640,
+              "name": "行动建议标题",
+              "fill": "#4A3858",
+              "content": "行动建议",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "DXpLS",
+              "x": 40,
+              "y": 666,
+              "name": "行动建议内容",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 332,
+              "content": "1. 先复用该账号高互动选题模板，连续发布 7 天\n2. 每条内容保留一个“可立即执行”的清单结尾\n3. 评论区固定追问一句，提升收藏后的回访与转化",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "Dd6Lw",
+              "x": 158,
+              "y": 454,
+              "name": "爆款角标",
+              "width": 30,
+              "height": 30,
+              "fill": "#F9EEF4",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#ECD5E1"
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "U2T2B",
+                  "x": 8,
+                  "y": 17,
+                  "name": "trendLine1",
+                  "fill": "#E39CC0",
+                  "width": 4,
+                  "height": 5
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "wIMbL",
+                  "x": 14,
+                  "y": 13,
+                  "name": "trendLine2",
+                  "fill": "#D98AB5",
+                  "width": 4,
+                  "height": 9
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "clS2l",
+                  "x": 20,
+                  "y": 9,
+                  "name": "trendLine3",
+                  "fill": "#CD76AA",
+                  "width": 4,
+                  "height": 13
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vmeQo",
+              "x": 348,
+              "y": 454,
+              "name": "策略角标",
+              "width": 30,
+              "height": 30,
+              "fill": "#EEF2FB",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#DBE5F5"
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "x815I",
+                  "x": 9,
+                  "y": 9,
+                  "name": "insightCircle",
+                  "fill": "#87A7E8",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "MpSdx",
+                  "x": 22,
+                  "y": 8,
+                  "name": "insightDot",
+                  "fill": "#A9BCEA",
+                  "width": 3,
+                  "height": 3
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 11,
+              "id": "iY2dE",
+              "x": 300,
+              "y": 638,
+              "name": "行动高亮标签底",
+              "fill": "#E8EFFC",
+              "width": 74,
+              "height": 22
+            },
+            {
+              "type": "text",
+              "id": "lb81r",
+              "x": 326,
+              "y": 642,
+              "name": "行动高亮标签文",
+              "fill": "#5F75A1",
+              "content": "重点",
+              "fontFamily": "Inter",
+              "fontSize": 10,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oue9U",
+          "x": 1564,
+          "y": 24,
+          "name": "AI竞品分析-历史记录",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "0YFaN",
+              "x": 24,
+              "y": 468,
+              "name": "列表下半区容器",
+              "width": 366,
+              "height": 404,
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x8Dga",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#EAF0F6"
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dA7QJ",
+                      "name": "head1",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pasEi",
+                          "name": "name1",
+                          "fill": "#1F2A37",
+                          "content": "晨光理财号",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Imceh",
+                          "name": "tag1",
+                          "fill": "#EAF5FF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bDs56",
+                              "name": "tagText1",
+                              "fill": "#4F7FAF",
+                              "content": "小红书",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l8VUP",
+                      "name": "foot1",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3OixC",
+                          "name": "time1",
+                          "fill": "#7B8A9A",
+                          "content": "分析时间 2026-03-25 09:40",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "6cZ2V",
+                          "name": "rightActions1",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RrbgC",
+                              "name": "recentPill1",
+                              "fill": "#FFF3E8",
+                              "cornerRadius": 10,
+                              "padding": [
+                                3,
+                                10
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SzCGE",
+                                  "name": "recentText",
+                                  "fill": "#A65A00",
+                                  "content": "最近",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "RghWp",
+                              "name": "cta1Btn",
+                              "fill": "#EAF2FF",
+                              "cornerRadius": 999,
+                              "padding": [
+                                7,
+                                14
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r6833",
+                                  "name": "cta1Text",
+                                  "fill": "#6A7F9F",
+                                  "content": "重新查看",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T1qRq",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#EAF0F6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PW8gm",
+                      "name": "head2",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Brvt5",
+                          "name": "name2",
+                          "fill": "#1F2A37",
+                          "content": "海盐情报站",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Sq8ne",
+                          "name": "tag2",
+                          "fill": "#EEF9F2",
+                          "cornerRadius": 999,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tS2Vx",
+                              "name": "tagText2",
+                              "fill": "#4B8A68",
+                              "content": "公众号",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H9Nv2",
+                      "name": "foot2",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZFz6r",
+                          "name": "time2",
+                          "fill": "#7B8A9A",
+                          "content": "分析时间 2026-03-24 21:18",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NT03J",
+                          "name": "cta2Btn",
+                          "fill": "#EAF2FF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4lFxB",
+                              "name": "cta2Text",
+                              "fill": "#6A7F9F",
+                              "content": "重新查看",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kgOwL",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#EAF0F6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pRmwK",
+                      "name": "head3",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UWOjg",
+                          "name": "name3",
+                          "fill": "#1F2A37",
+                          "content": "青岚数据录",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JdlHh",
+                          "name": "tag3",
+                          "fill": "#FFF4E9",
+                          "cornerRadius": 999,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "srb5V",
+                              "name": "tagText3",
+                              "fill": "#A17342",
+                              "content": "B站",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vuWFK",
+                      "name": "foot3",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gTDIq",
+                          "name": "time3",
+                          "fill": "#7B8A9A",
+                          "content": "分析时间 2026-03-24 13:06",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bspZS",
+                          "name": "cta3Btn",
+                          "fill": "#EEF3F9",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t00sC",
+                              "name": "cta3Text",
+                              "fill": "#6F7F93",
+                              "content": "重新查看",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "6UhSp",
+              "x": 30,
+              "y": 54,
+              "name": "页面标题",
+              "fill": "#3B2B43",
+              "content": "历史记录",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "GzgWi",
+              "x": 30,
+              "y": 96,
+              "name": "副提示",
+              "fill": "#6A5D77",
+              "content": "快速找到过往分析，并重新进入报告",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "PqDVL",
+              "x": 30,
+              "y": 128,
+              "name": "筛选-全部",
+              "fill": "#EADFF7",
+              "width": 56,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "v4qnc",
+              "x": 47,
+              "y": 136,
+              "name": "筛选-全部文",
+              "fill": "#5A4B66",
+              "content": "全部",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "XniKs",
+              "x": 92,
+              "y": 128,
+              "name": "筛选-小红书",
+              "fill": "#F7DDE8",
+              "width": 72,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "TOGtF",
+              "x": 108,
+              "y": 136,
+              "name": "筛选-小红书文",
+              "fill": "#5A4B66",
+              "content": "小红书",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "MOSFq",
+              "x": 170,
+              "y": 128,
+              "name": "筛选-抖音",
+              "fill": "#E7F4F2",
+              "width": 56,
+              "height": 28
+            },
+            {
+              "type": "text",
+              "id": "5h7pF",
+              "x": 187,
+              "y": 136,
+              "name": "筛选-抖音文",
+              "fill": "#5A4B66",
+              "content": "抖音",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "AvdVL",
+              "x": 30,
+              "y": 176,
+              "name": "列表标题",
+              "fill": "#3B2B43",
+              "content": "过往分析账号",
+              "fontFamily": "Inter",
+              "fontSize": 17,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "zXpYd",
+              "x": 24,
+              "y": 212,
+              "name": "记录卡1",
+              "fill": "#FFFEFD",
+              "width": 366,
+              "height": 112,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E7DBED"
+              }
+            },
+            {
+              "type": "text",
+              "id": "2aurm",
+              "x": 40,
+              "y": 230,
+              "name": "账号1",
+              "fill": "#3B2B43",
+              "content": "@美妆实验室Luna",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "L2Ek3",
+              "x": 40,
+              "y": 287,
+              "name": "标签1",
+              "fill": "#F7DDE8",
+              "width": 62,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "aZjjL",
+              "x": 54,
+              "y": 291,
+              "name": "标签1文",
+              "fill": "#5A4B66",
+              "content": "小红书",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "ysMrO",
+              "x": 108,
+              "y": 295,
+              "name": "时间1",
+              "fill": "#8A7E98",
+              "content": "2026.03.22 21:18",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 17,
+              "id": "X8RWb",
+              "x": 301,
+              "y": 277,
+              "name": "重看1底",
+              "fill": "#EAF2FF",
+              "width": 74,
+              "height": 34
+            },
+            {
+              "type": "text",
+              "id": "xfANo",
+              "x": 316,
+              "y": 286,
+              "name": "重看1文",
+              "fill": "#5F6F86",
+              "content": "重新查看",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "ZIrbm",
+              "x": 24,
+              "y": 336,
+              "name": "记录卡2",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 112,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "Aluag",
+              "x": 40,
+              "y": 356,
+              "name": "账号2",
+              "fill": "#3B2B43",
+              "content": "@增长笔记By阿青",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "GdQHK",
+              "x": 40,
+              "y": 409,
+              "name": "标签2",
+              "fill": "#E7F4F2",
+              "width": 48,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "UQkfw",
+              "x": 54,
+              "y": 413,
+              "name": "标签2文",
+              "fill": "#5A4B66",
+              "content": "抖音",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "98ifV",
+              "x": 98,
+              "y": 417,
+              "name": "时间2",
+              "fill": "#8A7E98",
+              "content": "2026.03.20 19:42",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 17,
+              "id": "8IfSf",
+              "x": 301,
+              "y": 399,
+              "name": "重看2底",
+              "fill": "#EAF2FF",
+              "width": 74,
+              "height": 34
+            },
+            {
+              "type": "text",
+              "id": "kwoKH",
+              "x": 316,
+              "y": 408,
+              "name": "重看2文",
+              "fill": "#5F6F86",
+              "content": "重新查看",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "ellipse",
+              "id": "JAIR6",
+              "x": 316,
+              "y": 74,
+              "name": "历史页柔光",
+              "fill": "#E8DDF866",
+              "width": 74,
+              "height": 74
+            },
+            {
+              "type": "frame",
+              "id": "CTavh",
+              "x": 344,
+              "y": 212,
+              "name": "记录卡1插图占位",
+              "width": 30,
+              "height": 30,
+              "fill": "#EEF4FD",
+              "cornerRadius": 10,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#DCE6F5"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "3KvTy",
+                  "name": "icon1bg",
+                  "fill": "#D9E8FF",
+                  "width": 18,
+                  "height": 18
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Gzkfb",
+                  "name": "icon1dot",
+                  "fill": "#7EA4DF",
+                  "width": 6,
+                  "height": 6
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3106E",
+              "x": 344,
+              "y": 348,
+              "name": "记录卡2插图占位",
+              "width": 30,
+              "height": 30,
+              "fill": "#F1F7F1",
+              "cornerRadius": 9,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#DCEBDF"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "Bc8Nf",
+                  "name": "icon2bg",
+                  "fill": "#DDF2E3",
+                  "width": 14,
+                  "height": 14
+                },
+                {
+                  "type": "ellipse",
+                  "id": "jVf77",
+                  "name": "icon2leaf",
+                  "fill": "#82BE98",
+                  "width": 7,
+                  "height": 8
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 10,
+              "id": "6kRH8",
+              "x": 300,
+              "y": 220,
+              "name": "最新标签底",
+              "fill": "#EAF2FF",
+              "width": 60,
+              "height": 20
+            },
+            {
+              "type": "text",
+              "id": "An22F",
+              "x": 320,
+              "y": 226,
+              "name": "最新标签文",
+              "fill": "#6381B4",
+              "content": "最近",
+              "fontFamily": "Inter",
+              "fontSize": 10,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vKgbk",
+          "x": 2021,
+          "y": 24,
+          "name": "AI竞品分析-多账号对比",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "hWysA",
+              "x": 24,
+              "y": 706,
+              "name": "推荐结论容器",
+              "width": 366,
+              "height": 166,
+              "fill": "#FFFDFB",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "18eln",
+                  "fill": "#6C5A79",
+                  "content": "推荐结论",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "rt6HI",
+                  "fill": "#6E5F78",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "增长对标：优先参考账号 B（更新密度高，互动讨论强）",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "wA9AS",
+                  "fill": "#606B83",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "风格参考：优先参考账号 A（表达稳定，收藏反馈更好）",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "xFsNy",
+                  "fill": "#61705C",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "变现研究：优先参考账号 C（转化链路完整，成交导向明确）",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "7Q3wb",
+              "x": 30,
+              "y": 54,
+              "name": "标题",
+              "fill": "#3B2B43",
+              "content": "多账号对比",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "vciUI",
+              "x": 30,
+              "y": 96,
+              "name": "副标题",
+              "fill": "#6A5D77",
+              "content": "快速看懂差异，找到更清晰的对标对象",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "qCGGW",
+              "x": 24,
+              "y": 126,
+              "name": "账号选择区",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 136,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "nJyMS",
+              "x": 40,
+              "y": 142,
+              "name": "选择标题",
+              "fill": "#3B2B43",
+              "content": "当前对比账号",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "RjX3V",
+              "x": 40,
+              "y": 170,
+              "name": "账号A",
+              "fill": "#F7DDE8",
+              "width": 102,
+              "height": 70
+            },
+            {
+              "type": "text",
+              "id": "ZD1nX",
+              "x": 49,
+              "y": 186,
+              "name": "账号A文",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 84,
+              "content": "@美妆实验室\n小红书",
+              "lineHeight": 1.35,
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "K7u2Y",
+              "x": 154,
+              "y": 170,
+              "name": "账号B",
+              "fill": "#E7F4F2",
+              "width": 102,
+              "height": 70
+            },
+            {
+              "type": "text",
+              "id": "cDmzT",
+              "x": 163,
+              "y": 186,
+              "name": "账号B文",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 84,
+              "content": "@增长笔记\n抖音",
+              "lineHeight": 1.35,
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "atTE3",
+              "x": 268,
+              "y": 170,
+              "name": "账号C",
+              "fill": "#EAE8FB",
+              "width": 102,
+              "height": 70
+            },
+            {
+              "type": "text",
+              "id": "eg6lh",
+              "x": 277,
+              "y": 186,
+              "name": "账号C文",
+              "fill": "#5A4B66",
+              "textGrowth": "fixed-width",
+              "width": 84,
+              "content": "@开店增长\n抖音",
+              "lineHeight": 1.35,
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "iJC9t",
+              "x": 24,
+              "y": 274,
+              "name": "核心指标对比",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 210,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "jkyWu",
+              "x": 40,
+              "y": 290,
+              "name": "核心指标标题",
+              "fill": "#3B2B43",
+              "content": "核心差异速览",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "8VbLH",
+              "x": 40,
+              "y": 320,
+              "name": "r1",
+              "fill": "#6A5D77",
+              "content": "内容方向",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "jPNQx",
+              "x": 120,
+              "y": 320,
+              "name": "r1v",
+              "fill": "#4E3E5B",
+              "content": "A 护肤避坑  |  B 增长拆解  |  C 变现实操",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 5,
+              "id": "5FSbB",
+              "x": 40,
+              "y": 342,
+              "name": "条1底",
+              "fill": "#F1ECF7",
+              "width": 326,
+              "height": 10
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 5,
+              "id": "hd1M9",
+              "x": 40,
+              "y": 342,
+              "name": "条1A",
+              "fill": "#E6A8C8",
+              "width": 132,
+              "height": 10
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 5,
+              "id": "kb8g2",
+              "x": 174,
+              "y": 342,
+              "name": "条1B",
+              "fill": "#9ED3C8",
+              "width": 98,
+              "height": 10
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 5,
+              "id": "8p8bE",
+              "x": 274,
+              "y": 342,
+              "name": "条1C",
+              "fill": "#B7B4EA",
+              "width": 92,
+              "height": 10
+            },
+            {
+              "type": "text",
+              "id": "HLPO7",
+              "x": 40,
+              "y": 366,
+              "name": "r2",
+              "fill": "#6A5D77",
+              "content": "更新节奏",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "BFXsk",
+              "x": 120,
+              "y": 366,
+              "name": "r2v",
+              "fill": "#4E3E5B",
+              "content": "A 每日1更  |  B 每日2更  |  C 隔日1更",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "LILAb",
+              "x": 40,
+              "y": 392,
+              "name": "r3",
+              "fill": "#6A5D77",
+              "content": "互动表现",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "A8Qtn",
+              "x": 120,
+              "y": 392,
+              "name": "r3v",
+              "fill": "#4E3E5B",
+              "content": "A 收藏强  |  B 评论强  |  C 转化强",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "eQLFw",
+              "x": 40,
+              "y": 418,
+              "name": "r4",
+              "fill": "#6A5D77",
+              "content": "爆款占比",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "6QkQQ",
+              "x": 120,
+              "y": 418,
+              "name": "r4v",
+              "fill": "#4E3E5B",
+              "content": "A 32%  |  B 41%  |  C 27%",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "RaHqd",
+              "x": 40,
+              "y": 444,
+              "name": "重点提示",
+              "fill": "#F3EAF9",
+              "width": 326,
+              "height": 24
+            },
+            {
+              "type": "text",
+              "id": "WABJr",
+              "x": 52,
+              "y": 450,
+              "name": "重点提示文",
+              "fill": "#5A4B66",
+              "content": "差异最明显：B 在“更新密度 + 评论互动”领先",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "GMMkE",
+              "x": 24,
+              "y": 496,
+              "name": "策略差异解读",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 198,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "wMy8L",
+              "x": 40,
+              "y": 512,
+              "name": "策略标题",
+              "fill": "#3B2B43",
+              "content": "策略差异解读",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "6V3Lm",
+              "x": 40,
+              "y": 540,
+              "name": "s1",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 332,
+              "content": "定位差异：A 以“信任建立”驱动，B 以“信息密度”驱动，C 以“结果导向”驱动。",
+              "lineHeight": 1.48,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "UikjO",
+              "x": 40,
+              "y": 582,
+              "name": "s2",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 332,
+              "content": "选题打法：A 擅长避坑对比，B 擅长结构化拆解，C 擅长场景化成交话术。",
+              "lineHeight": 1.48,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "PZMsK",
+              "x": 40,
+              "y": 624,
+              "name": "s3",
+              "fill": "#625570",
+              "textGrowth": "fixed-width",
+              "width": 332,
+              "content": "爆款驱动：B 的爆款更依赖高频更新与评论讨论，A/C 更依赖收藏与转化闭环。",
+              "lineHeight": 1.48,
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CtPNg",
+          "x": 2478,
+          "y": 24,
+          "name": "AI竞品分析-分享海报",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dHZfO",
+              "name": "Status Bar",
+              "width": "fill_container",
+              "height": 62,
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "f1Z6S",
+                  "name": "statusTime",
+                  "fill": "#2F2A26",
+                  "content": "9:41",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "w66EW",
+                  "name": "statusInfo",
+                  "fill": "#6E6258",
+                  "content": "5G 100%",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U0cyh",
+              "name": "appWrap",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                12,
+                20,
+                20,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YeTRc",
+                  "name": "pageTitle",
+                  "fill": "#2F2A26",
+                  "content": "分享海报",
+                  "fontFamily": "Inter",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "9zXIg",
+                  "name": "pageHint",
+                  "fill": "#7A6D62",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "一键生成高可读海报，分享你的 AI 竞品洞察",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "hq8O8",
+                  "name": "posterCard",
+                  "width": "fill_container",
+                  "height": 344,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#F1DDD0"
+                  },
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bf7di",
+                      "name": "tagRow",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BGzhx",
+                          "name": "tagA",
+                          "fill": "#FFE8DC",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "7GgGc",
+                              "name": "tagAText",
+                              "fill": "#B35C3C",
+                              "content": "增长机会",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eCwQO",
+                          "name": "tagB",
+                          "fill": "#E8F5EC",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tDj9z",
+                              "name": "tagBText",
+                              "fill": "#3D7A53",
+                              "content": "策略建议",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kocto",
+                          "name": "tagC",
+                          "fill": "#EAF0FF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Gfa9m",
+                              "name": "tagCText",
+                              "fill": "#4862A8",
+                              "content": "重点结论",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oyA4y",
+                      "name": "posterPreview",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFF6EF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#FFEDE3",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 18,
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "5TDvs",
+                          "name": "previewTop",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "justifyContent": "end",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "t411r",
+                              "name": "authorMeta",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "SFSOT",
+                                  "name": "avatarSlot",
+                                  "fill": "#F6A776",
+                                  "width": 22,
+                                  "height": 22,
+                                  "stroke": {
+                                    "thickness": 1,
+                                    "fill": "#FFFFFF"
+                                  }
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ERTg1",
+                                  "name": "authorName",
+                                  "fill": "#8A7D73",
+                                  "content": "产品增长实验室",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wotrc",
+                          "name": "previewMain",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": [
+                            4,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j85Iv",
+                              "name": "previewHeadline",
+                              "fill": "#2F2A26",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "AI竞品增长信号：\n3 个机会点正在放大",
+                              "lineHeight": 1.3,
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "45dCK",
+                              "name": "trendCard",
+                              "width": "fill_container",
+                              "height": 58,
+                              "fill": "#FFF3EA",
+                              "cornerRadius": 12,
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "aA49m",
+                                  "name": "trendText",
+                                  "fill": "#B35C3C",
+                                  "content": "近7日 增长 +18%",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "QjnQy",
+                                  "name": "sparkline",
+                                  "height": 34,
+                                  "gap": 3,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "2AGub",
+                                      "name": "bar1",
+                                      "fill": "#F6C2A3",
+                                      "width": 5,
+                                      "height": 12
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "wyOkM",
+                                      "name": "bar2",
+                                      "fill": "#F4B086",
+                                      "width": 5,
+                                      "height": 16
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "TGf5t",
+                                      "name": "bar3",
+                                      "fill": "#F39B6D",
+                                      "width": 5,
+                                      "height": 23
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "7TJJ2",
+                                      "name": "bar4",
+                                      "fill": "#F08B59",
+                                      "width": 5,
+                                      "height": 29
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "tHioy",
+                              "name": "previewSummary",
+                              "fill": "#5E5249",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "本周监测 12 款同类产品，用户对“结果可视化 + 模板复用”反馈显著提升。",
+                              "lineHeight": 1.55,
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9prfV",
+                          "name": "previewFooterWrap",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "sZBht",
+                              "name": "keywordRow",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Nmc3n",
+                                  "name": "kwTag1",
+                                  "fill": "#FFE8DC",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fa74Q",
+                                      "name": "kwTag1Text",
+                                      "fill": "#A25738",
+                                      "content": "留存提升",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "rzQik",
+                                  "name": "kwTag2",
+                                  "fill": "#EAF0FF",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "pWXZl",
+                                      "name": "kwTag2Text",
+                                      "fill": "#4862A8",
+                                      "content": "定价策略",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "6TrLm",
+                              "name": "previewMetaRow",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "crYoR",
+                                  "name": "previewSource",
+                                  "fill": "#8D7E72",
+                                  "content": "数据来源：AI竞品分析 · 2026.03",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "nHvaq",
+                                  "name": "cornerBadge",
+                                  "fill": "#FFE7DA",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    3,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "KfHZQ",
+                                      "name": "cornerBadgeText",
+                                      "fill": "#B35C3C",
+                                      "content": "可分享封面",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 10,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "66YG8",
+                  "name": "templateSection",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0yOfx",
+                      "name": "templateTitle",
+                      "fill": "#4A3F37",
+                      "content": "海报模板",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GWge0",
+                      "name": "templateSwitch",
+                      "width": "fill_container",
+                      "height": 46,
+                      "fill": "#F7EDE4",
+                      "cornerRadius": 14,
+                      "gap": 8,
+                      "padding": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CU965",
+                          "name": "opt1",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2ICt1",
+                              "name": "opt1Text",
+                              "fill": "#3F352F",
+                              "content": "简约",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nXhZq",
+                          "name": "opt2",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F7EDE4",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mfTVk",
+                              "name": "opt2Text",
+                              "fill": "#8A7B70",
+                              "content": "数据",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Bn6sz",
+                          "name": "opt3",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F7EDE4",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rPPPU",
+                              "name": "opt3Text",
+                              "fill": "#8A7B70",
+                              "content": "对比",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hfGIl",
+                  "name": "shareSection",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "92i3l",
+                      "name": "shareTitle",
+                      "fill": "#4A3F37",
+                      "content": "分享渠道",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Red7N",
+                      "name": "shareGrid",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "r9gqU",
+                          "name": "shareRow1",
+                          "width": "fill_container",
+                          "height": 44,
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "dSOFB",
+                              "name": "btn1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#EAF6EE",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "QIxiH",
+                                  "name": "btn1Text",
+                                  "fill": "#2F7A4B",
+                                  "content": "微信",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qGgKG",
+                              "name": "btn2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#EAF0FF",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "urPNN",
+                                  "name": "btn2Text",
+                                  "fill": "#4563A7",
+                                  "content": "朋友圈",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DcMT3",
+                          "name": "shareRow2",
+                          "width": "fill_container",
+                          "height": 44,
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "xdhaC",
+                              "name": "btn3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFF1E7",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OYSdn",
+                                  "name": "btn3Text",
+                                  "fill": "#B66A3F",
+                                  "content": "飞书",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pNLcK",
+                              "name": "btn4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#F3ECFF",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Kx2ir",
+                                  "name": "btn4Text",
+                                  "fill": "#6A57A5",
+                                  "content": "复制链接",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "R32MQ",
+                  "name": "cta",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#F6A776",
+                  "cornerRadius": 14,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IrYft",
+                      "name": "ctaText",
+                      "fill": "#FFFFFF",
+                      "content": "生成并分享海报",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a1pNW",
+          "x": 2935,
+          "y": 24,
+          "name": "AI竞品分析-导出报告",
+          "clip": true,
+          "width": 414,
+          "height": 896,
+          "fill": "#FFF9F4",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ybeku",
+              "x": 30,
+              "y": 54,
+              "name": "标题",
+              "fill": "#3B2B43",
+              "content": "导出报告",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "AFmJR",
+              "x": 30,
+              "y": 96,
+              "name": "副标题",
+              "fill": "#6A5D77",
+              "content": "一键生成可分享版本，发给同事或客户",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 18,
+              "id": "rjpZa",
+              "x": 24,
+              "y": 130,
+              "name": "导出主卡",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 278,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "uKRm4",
+              "x": 40,
+              "y": 148,
+              "name": "格式标题",
+              "fill": "#3B2B43",
+              "content": "导出格式",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "s6Pj6",
+              "x": 40,
+              "y": 176,
+              "name": "PDF标签",
+              "fill": "#EAE8FB",
+              "width": 104,
+              "height": 74
+            },
+            {
+              "type": "text",
+              "id": "cKGQM",
+              "x": 72,
+              "y": 205,
+              "name": "PDF文",
+              "fill": "#55486A",
+              "content": "PDF",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "43KFD",
+              "x": 154,
+              "y": 176,
+              "name": "PPT标签",
+              "fill": "#F7DDE8",
+              "width": 104,
+              "height": 74
+            },
+            {
+              "type": "text",
+              "id": "kiw3R",
+              "x": 186,
+              "y": 205,
+              "name": "PPT文",
+              "fill": "#55486A",
+              "content": "PPT",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "9pBuQ",
+              "x": 268,
+              "y": 176,
+              "name": "长图标签",
+              "fill": "#E7F4F2",
+              "width": 104,
+              "height": 74
+            },
+            {
+              "type": "text",
+              "id": "zXOgh",
+              "x": 293,
+              "y": 205,
+              "name": "长图文",
+              "fill": "#55486A",
+              "content": "长图",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "iNRpX",
+              "x": 40,
+              "y": 272,
+              "name": "导出选项标题",
+              "fill": "#3B2B43",
+              "content": "导出选项",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "jv230",
+              "x": 40,
+              "y": 300,
+              "name": "选项1底",
+              "fill": "#F9F5FC",
+              "width": 326,
+              "height": 38
+            },
+            {
+              "type": "text",
+              "id": "VCyDR",
+              "x": 52,
+              "y": 311,
+              "name": "选项1文",
+              "fill": "#5A4B66",
+              "content": "附带核心结论摘要",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "azxEA",
+              "x": 326,
+              "y": 307,
+              "name": "开关1",
+              "fill": "#4E395A",
+              "width": 28,
+              "height": 24
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "rqbG1",
+              "x": 40,
+              "y": 346,
+              "name": "选项2底",
+              "fill": "#F9F5FC",
+              "width": 326,
+              "height": 38
+            },
+            {
+              "type": "text",
+              "id": "BpUuh",
+              "x": 52,
+              "y": 357,
+              "name": "选项2文",
+              "fill": "#5A4B66",
+              "content": "附带行动建议清单",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "600"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 12,
+              "id": "0wmio",
+              "x": 326,
+              "y": 353,
+              "name": "开关2",
+              "fill": "#4E395A",
+              "width": 28,
+              "height": 24
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 18,
+              "id": "Zvf09",
+              "x": 24,
+              "y": 422,
+              "name": "发送卡",
+              "fill": "#FFFFFF",
+              "width": 366,
+              "height": 170,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#EDE3F1"
+              }
+            },
+            {
+              "type": "text",
+              "id": "w4sMS",
+              "x": 40,
+              "y": 440,
+              "name": "邮箱标题",
+              "fill": "#3B2B43",
+              "content": "发送到邮箱",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "700"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "jb0g3",
+              "x": 40,
+              "y": 468,
+              "name": "邮箱输入",
+              "fill": "#F7F2FA",
+              "width": 326,
+              "height": 58,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E2D6EB"
+              }
+            },
+            {
+              "type": "text",
+              "id": "DOssF",
+              "x": 54,
+              "y": 490,
+              "name": "邮箱提示",
+              "fill": "#7D7189",
+              "content": "name@company.com",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "4pfcP",
+              "x": 40,
+              "y": 538,
+              "name": "邮箱说明",
+              "fill": "#8A7E98",
+              "content": "导出后将自动发送下载链接",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 16,
+              "id": "SMPZ7",
+              "x": 24,
+              "y": 760,
+              "name": "底部操作容器",
+              "fill": "#F8FBFF",
+              "width": 366,
+              "height": 112,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E6EEF8"
+              }
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 26,
+              "id": "dsNco",
+              "x": 40,
+              "y": 790,
+              "name": "主按钮",
+              "fill": "#4E395A",
+              "width": 334,
+              "height": 52
+            },
+            {
+              "type": "text",
+              "id": "wYi5f",
+              "x": 154,
+              "y": 807,
+              "name": "主按钮文",
+              "fill": "#FFFFFF",
+              "content": "确认导出并发送",
+              "fontFamily": "Inter",
+              "fontSize": 17,
+              "fontWeight": "700"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

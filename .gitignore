@@ -1,0 +1,6 @@
+.DS_Store
+.skill-staging/
+ios-app/node_modules/
+ios-app/.expo/
+ios-app/.home/
+ios-app/dist/
